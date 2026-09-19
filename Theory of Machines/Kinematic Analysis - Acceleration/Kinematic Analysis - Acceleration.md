@@ -19,7 +19,7 @@ Similar to velocity, acceleration of various components of a mechanism can be ca
 ### Illustrative Example 1: Acceleration polygon of a four bar linkage  
 The following example is only to illustrate the process and a proper scale is not adhered to.  
   
-![Image](Attachments/8D185573-1F71-4942-ABEB-4C1653B7C5A0.heic)  
+![Image](Attachments/8D185573-1F71-4942-ABEB-4C1653B7C5A0.png)  
   
 ![Step 1: draw a point to represent the fixed links at origin](Attachments/39CB5967-F902-4A9A-A133-BB0235E63407.png)  
 ## Vectorial Analysis  
